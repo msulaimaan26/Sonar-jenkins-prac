@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.1" name="sq.jenkins.CalculatorTest" time="0.093" tests="2" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.1" name="sq.jenkins.CalculatorTest" time="0.114" tests="2" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="25"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="IN"/>
     <property name="sun.boot.library.path" value="C:\Users\Sulaiman\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_25.0.5.v20261030-0959\jre\bin"/>
-    <property name="sun.java.command" value="C:\Users\Sulaiman\AppData\Local\Temp\surefire4673271656225309502\surefirebooter-20261213171726748_3.jar C:\Users\Sulaiman\AppData\Local\Temp\surefire4673271656225309502 2026-12-13T17-17-26_459-jvmRun1 surefire-20261213171726748_1tmp surefire_0-20261213171726748_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\Sulaiman\AppData\Local\Temp\surefire108981905354966232\surefirebooter-20261213173902116_3.jar C:\Users\Sulaiman\AppData\Local\Temp\surefire108981905354966232 2026-12-13T17-39-01_882-jvmRun1 surefire-20261213173902116_1tmp surefire_0-20261213173902116_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\Sulaiman\eclipse-workspace\jenkins\target\test-classes;C:\Users\Sulaiman\eclipse-workspace\jenkins\target\classes;C:\Users\Sulaiman\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.0\junit-jupiter-api-5.11.0.jar;C:\Users\Sulaiman\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Sulaiman\.m2\repository\org\junit\platform\junit-platform-commons\1.11.0\junit-platform-commons-1.11.0.jar;C:\Users\Sulaiman\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Sulaiman\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.0\junit-jupiter-params-5.11.0.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -30,7 +30,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\Sulaiman\AppData\Local\Temp\surefire4673271656225309502\surefirebooter-20261213171726748_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\Sulaiman\AppData\Local\Temp\surefire108981905354966232\surefirebooter-20261213173902116_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="25.0.5+8-LTS"/>
@@ -61,6 +61,6 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="69.0"/>
   </properties>
-  <testcase name="testAdd" classname="sq.jenkins.CalculatorTest" time="0.043"/>
-  <testcase name="testSubtract" classname="sq.jenkins.CalculatorTest" time="0.002"/>
+  <testcase name="testAdd" classname="sq.jenkins.CalculatorTest" time="0.057"/>
+  <testcase name="testSubtract" classname="sq.jenkins.CalculatorTest" time="0.003"/>
 </testsuite>

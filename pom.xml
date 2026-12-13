@@ -8,12 +8,12 @@
   <version>0.0.1-SNAPSHOT</version>
 
   <name>jenkins</name>
-  <url>http://example.com</url>
+  <url>http://www.example.com</url>
 
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.release>17</maven.compiler.release>
-    <sonar.projectKey>Simple-calculator</sonar.projectKey>
+    <sonar.projectKey>Simple-Calculator</sonar.projectKey>
     <sonar.projectName>Simple Calculator</sonar.projectName>
     <sonar.host.url>http://localhost:9000</sonar.host.url>
   </properties>
