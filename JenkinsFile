@@ -36,10 +36,18 @@ pipeline {
                 }
             }
         }
+        stage('Quality Gate') {
+            steps {
+                echo 'Waiting for SonarQube Quality Gate webhook...'
+                timeout(time: 10, unit: 'MINUTES') {
+                    waitForQualityGate(abortPipeline: true)
+                }
+            }
+        }
     }
     post {
         success {
-            echo 'Build and SonarQube analysis completed!'
+            echo 'Build, tests, and Quality Gate passed!'
         }
         failure {
             echo 'Pipeline failed. Check Console Output.'
