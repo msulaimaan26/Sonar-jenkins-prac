@@ -7,19 +7,19 @@ pipeline {
     stages {
         stage('SCM Synchronization') {
             steps {
-                echo 'Fetching source code from GitHub'
+                echo 'Fetching source code from GitHub...'
                 checkout scm
             }
         }
         stage('Static Verification') {
             steps {
-                echo 'Validating Maven project'
+                echo 'Validating Maven project...'
                 bat 'mvn validate'
             }
         }
         stage('Compilation & Automated Testing') {
             steps {
-                echo 'Compiling and executing JUnit tests'
+                echo 'Compiling and executing JUnit tests...'
                 bat 'mvn clean package'
             }
             post {
@@ -30,16 +30,17 @@ pipeline {
         }
         stage('SonarQube Analysis') {
             steps {
-                echo 'Starting SonarQube analysis'
+                echo 'Starting SonarQube analysis...'
                 withSonarQubeEnv('SonarQube-Local') {
-                    bat 'mvn sonar:sonar'
+                    bat 'mvn sonar:sonar -Dsonar.token=%SONAR_AUTH_TOKEN%'
                 }
             }
         }
         stage('Quality Gate') {
             steps {
                 echo 'Waiting for SonarQube Quality Gate webhook...'
-                timeout(time: 10, unit: 'MINUTES') {
+                sleep 10
+                timeout(time: 5, unit: 'MINUTES') {
                     waitForQualityGate(abortPipeline: true)
                 }
             }
@@ -47,7 +48,7 @@ pipeline {
     }
     post {
         success {
-            echo 'Build, tests, and Quality Gate passed!'
+            echo 'Build, tests, and SonarQube Quality Gate passed!'
         }
         failure {
             echo 'Pipeline failed. Check Console Output.'
